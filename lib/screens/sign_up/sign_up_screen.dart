@@ -3,13 +3,15 @@ import 'package:example/colors.dart';
 import 'package:example/custom_text.dart';
 import 'package:example/input.dart';
 import 'package:example/screens/login/login_screen.dart';
+import 'package:example/screens/sign_up/sign_up_controller.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class SignUpScreen extends StatelessWidget {
-  const SignUpScreen({super.key});
+  SignUpScreen({super.key});
+  final controller = Get.put(SignupController());
 
   @override
   Widget build(BuildContext context) {
@@ -37,6 +39,7 @@ class SignUpScreen extends StatelessWidget {
               ),
               SizedBox(height: 40),
               CustomInputField(
+                textController: controller.nameController,
                 hintText: "Name",
                 fillColor: Color(0xffFFFFFF),
                 borderRadius: 100,
@@ -44,6 +47,7 @@ class SignUpScreen extends StatelessWidget {
               ),
               SizedBox(height: 20),
               CustomInputField(
+                textController: controller.emailController,
                 hintText: "Email",
                 fillColor: Color(0xffFFFFFF),
                 borderRadius: 100,
@@ -51,6 +55,7 @@ class SignUpScreen extends StatelessWidget {
               ),
               SizedBox(height: 20),
               CustomInputField(
+                textController: controller.passwordController,
                 hintText: "Password",
                 fillColor: Color(0xffFFFFFF),
                 borderRadius: 100,
@@ -59,6 +64,7 @@ class SignUpScreen extends StatelessWidget {
               ),
               SizedBox(height: 20),
               CustomInputField(
+                textController: controller.confirmPasswordController,
                 hintText: "Confirm Password",
                 fillColor: Color(0xffFFFFFF),
                 borderRadius: 100,
