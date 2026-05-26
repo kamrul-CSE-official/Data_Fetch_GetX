@@ -75,7 +75,9 @@ class SignUpScreen extends StatelessWidget {
 
               CustomButton(
                 text: "Sign UP",
-                onTap: () {},
+                onTap: () {
+                  controller.signup();
+                },
                 borderRadius: BorderRadius.all(Radius.circular(100)),
               ),
               SizedBox(height: 50),
@@ -94,29 +96,31 @@ class SignUpScreen extends StatelessWidget {
                 ],
               ),
               SizedBox(height: 30),
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  vertical: 20,
-                  horizontal: 20,
-                ),
+              Expanded(
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    vertical: 20,
+                    horizontal: 20,
+                  ),
 
-                decoration: BoxDecoration(
-                  color: Colors.white,
-                  borderRadius: BorderRadius.circular(30),
-                  border: Border.all(color: const Color(0xFFDDDDDD)),
-                ),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(30),
+                    border: Border.all(color: const Color(0xFFDDDDDD)),
+                  ),
 
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Image.asset("assets/google.png"),
-                    const SizedBox(width: 10),
-                    CustomText(
-                      text: "Continue with Google",
-                      fontSize: 16,
-                      color: AppColors.textPrimary,
-                    ),
-                  ],
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Image.asset("assets/google.png"),
+                      const SizedBox(width: 10),
+                      CustomText(
+                        text: "Continue with Google",
+                        fontSize: 16,
+                        color: AppColors.textPrimary,
+                      ),
+                    ],
+                  ),
                 ),
               ),
 

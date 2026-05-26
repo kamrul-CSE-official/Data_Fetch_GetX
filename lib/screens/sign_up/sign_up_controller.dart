@@ -11,7 +11,7 @@ class SignupController extends GetxController {
   final isLoading = false.obs;
 
   final String _url =
-      "https://vowel-frail-delouse.ngrok-free.dev/api/v1/auth/signup";
+      "http://10.0.2.2:5000/api/v1/auth/signup";
 
   @override
   void onClose() {

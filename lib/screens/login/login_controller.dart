@@ -36,8 +36,7 @@ class LoginController extends GetxController {
 
   Future<void> signin() async {
     try {
-      final url =
-          "https://vowel-frail-delouse.ngrok-free.dev/api/v1/auth/login";
+      final url ="http://10.0.2.2:5000/api/v1/auth/login";
 
       final response = await NetworkCaller().postRequest(
         url,
@@ -60,7 +59,7 @@ class LoginController extends GetxController {
     } catch (e) {
       Get.snackbar("Error", "Login failed");
     } finally {
-      Get.snackbar("Error", "Login failed");
+      // Get.snackbar("Error", "Login failed,,,,");
     }
   }
 }
